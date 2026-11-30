@@ -26,7 +26,7 @@ int main() {
         for (int j = 0; j < c2; j++) {
             C[i][j] = 0;
             for (int k = 0; k < c1; k++) {
-                C[i][j] += A[i][k] * B[k][j]; // Dot product calculation
+                C[i][j] += A[i][k] * B[k][j]; 
             }
         }
     }
